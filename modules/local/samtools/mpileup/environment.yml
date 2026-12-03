@@ -1,0 +1,8 @@
+name: samtools_mpileup
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - samtools=1.18
+

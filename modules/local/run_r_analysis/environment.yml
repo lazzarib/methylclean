@@ -1,0 +1,9 @@
+name: run_r_analysis
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base >=4.2
+  - r-dplyr
+  - r-readr
+  - r-tidyr

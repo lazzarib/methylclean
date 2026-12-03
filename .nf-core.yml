@@ -1,0 +1,12 @@
+lint:
+  actions_awsfulltest: False
+  pipeline_todos: False
+  files_exist: False
+  nextflow_config: False
+  files_unchanged:
+    - .gitignore
+  actions_ci: False
+  merge_markers: False
+  multiqc_config: False
+  pipeline_name_conventions: False
+repository_type: pipeline

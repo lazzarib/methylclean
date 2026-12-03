@@ -1,0 +1,21 @@
+# ignore nextflow output files
+.nextflow*
+
+# ignore data dir
+data/
+
+# ignore results dir
+work/
+results/
+
+# ignore any compressed file
+*.gz
+*.zip
+
+# suggerito da Paolo
+.nextflow/
+# se lavorate nella home
+.cache/
+.local/
+.conda/
+#

@@ -1,0 +1,92 @@
+{
+  "name": "nf-methylclean",
+  "homePage": "https://github.com/cnr-ibba/methylclean",
+  "repos": {
+    "https://github.com/cnr-ibba/nf-modules.git": {
+      "modules": {
+        "cnr-ibba": {
+          "seqkit/rmdup": {
+            "branch": "master",
+            "git_sha": "c101f87859323fe184912c12a17404149a2a9ddd",
+            "installed_by": ["modules"]
+          }
+        }
+      }
+    },
+    "https://github.com/nf-core/modules.git": {
+      "modules": {
+        "nf-core": {
+          "bwa/index": {
+            "branch": "master",
+            "git_sha": "3f5420aa22e00bd030a2556dfdffc9e164ec0ec5",
+            "installed_by": ["modules"]
+          },
+          "bwa/mem": {
+            "branch": "master",
+            "git_sha": "a64788f5ad388f1d2ac5bd5f1f3f8fc81476148c",
+            "installed_by": ["modules"]
+          },
+          "cat/fastq": {
+            "branch": "master",
+            "git_sha": "3f5420aa22e00bd030a2556dfdffc9e164ec0ec5",
+            "installed_by": ["modules"]
+          },
+          "custom/dumpsoftwareversions": {
+            "branch": "master",
+            "git_sha": "bba7e362e4afead70653f84d8700588ea28d0f9e",
+            "installed_by": ["modules"]
+          },
+          "fastqc": {
+            "branch": "master",
+            "git_sha": "65ad3e0b9a4099592e1102e92e10455dc661cf53",
+            "installed_by": ["modules"]
+          },
+      	  "multiqc": {
+            "branch": "master",
+            "git_sha": "4ab13872435962dadc239979554d13709e20bf29",
+            "installed_by": ["modules"]
+          },
+          "samtools/faidx": {
+            "branch": "master",
+            "git_sha": "a64788f5ad388f1d2ac5bd5f1f3f8fc81476148c",
+            "installed_by": ["modules"]
+          },
+          "samtools/index": {
+            "branch": "master",
+            "git_sha": "a64788f5ad388f1d2ac5bd5f1f3f8fc81476148c",
+            "installed_by": ["bam_markduplicates_picard", "modules"]
+          },
+          "tabix/bgzip": {
+            "branch": "master",
+            "git_sha": "3f5420aa22e00bd030a2556dfdffc9e164ec0ec5",
+            "installed_by": ["modules"]
+          },
+          "tabix/tabix": {
+            "branch": "master",
+            "git_sha": "3f5420aa22e00bd030a2556dfdffc9e164ec0ec5",
+            "installed_by": ["modules"]
+          },
+          "trimgalore": {
+            "branch": "master",
+            "git_sha": "3f5420aa22e00bd030a2556dfdffc9e164ec0ec5",
+            "installed_by": ["modules"]
+          }
+        }
+      },
+      "subworkflows": {
+        "nf-core": {
+          "bam_markduplicates_picard": {
+            "branch": "master",
+            "git_sha": "f4596fe0bdc096cf53ec4497e83defdb3a94ff62",
+            "installed_by": ["subworkflows"]
+          },
+          "bam_stats_samtools": {
+            "branch": "master",
+            "git_sha": "f4596fe0bdc096cf53ec4497e83defdb3a94ff62",
+            "installed_by": ["bam_markduplicates_picard"]
+          }
+        }
+      }
+    }
+  }
+}
